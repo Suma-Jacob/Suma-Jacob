@@ -1,7 +1,5 @@
 # Hi, I'm Suma Jacob 👋
 
-# Hi, I'm Suma Jacob 👋
-
 ###  Data Analyst | Business Intelligence |  QA Automation Engineer
 
 Passionate about building reliable software through test automation and transforming raw data into meaningful business insights.
